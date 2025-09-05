@@ -104,6 +104,12 @@ class Select extends Component
         })->all();
         $gitBasedApplications = [
             [
+                'id' => 'git-importer',
+                'name' => 'Import from Git Repository',
+                'description' => 'You can deploy any kind of public or private repositories from any Git provider.',
+                'logo' => asset('svgs/git.svg'),
+            ],
+            [
                 'id' => 'public',
                 'name' => 'Public Repository',
                 'description' => 'You can deploy any kind of public repositories from the supported git providers.',

@@ -4,6 +4,8 @@
     </x-slot>
     @if ($type === 'public')
         <livewire:project.new.public-git-repository :type="$type" />
+    @elseif ($type === 'git-importer')
+        <livewire:project.new.git-importer :type="$type" />
     @elseif ($type === 'private-gh-app')
         <livewire:project.new.github-private-repository :type="$type" />
     @elseif ($type === 'private-deploy-key')
